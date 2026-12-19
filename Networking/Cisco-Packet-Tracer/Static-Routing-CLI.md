@@ -96,3 +96,17 @@ Communication between the first and fifth LANs was successfully established in b
 
 - Cisco Packet Tracer
 - Cisco IOS CLI
+
+## Practical Screenshots
+
+### Network Topology
+![Static Routing Topology](Screenshots/Static-Routing-Topology.png)
+
+### Router CLI Verification
+![Router CLI Verification](Screenshots/Router0-CLI-Verification.png)
+
+### PC0 to PC4 Ping Test
+![PC0 to PC4 Ping Test](Screenshots/PC0-to-PC4-Ping-Test.png)
+
+### PC4 to PC0 Ping Test
+![PC4 to PC0 Ping Test](Screenshots/PC4-to-PC0-Ping-Test.png)
